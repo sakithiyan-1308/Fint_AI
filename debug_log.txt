@@ -1,0 +1,21 @@
+
+--- Checking User: priya.sharma@demo.com ---
+User ID: 3, Name: Priya Sharma
+Profile: Score=75.16, Tier=Low
+Income=189263.0, Savings=30000.0, Credit Used=34390.0, EMI=14705.0
+Credit Limit=615221.0, Age=45
+Bank Accounts: 1
+
+--- Checking User: vikram.singh@demo.com ---
+User ID: 4, Name: Vikram Singh
+Profile: Score=31.03, Tier=High
+Income=213528.0, Savings=30000.0, Credit Used=272987.0, EMI=25994.0
+Credit Limit=449899.0, Age=41
+Bank Accounts: 1
+
+--- Checking User: arjun@demo.com ---
+User ID: 1, Name: Arjun Mehra
+Profile: Score=0.0, Tier=Pending
+Income=125000.0, Savings=25000.0, Credit Used=145000.0, EMI=22500.0
+Credit Limit=500000.0, Age=32
+Bank Accounts: 2

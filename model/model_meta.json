@@ -1,0 +1,23 @@
+{
+  "features": [
+    "credit_utilization",
+    "savings_ratio",
+    "delinquency_risk",
+    "payment_consistency",
+    "emi_to_income_ratio",
+    "missed_payments",
+    "max_delay_months",
+    "avg_bill_amount",
+    "avg_payment",
+    "credit_limit",
+    "age",
+    "estimated_income"
+  ],
+  "metrics": {
+    "rmse": 2.04,
+    "mae": 1.627,
+    "r2": 0.9934
+  },
+  "target": "wellness_score",
+  "algorithm": "XGBoostRegressor"
+}
